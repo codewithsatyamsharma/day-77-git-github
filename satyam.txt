@@ -1,0 +1,4 @@
+hello i am sharma and today i am gone learn advance github 
+
+1 ---->    git init -----> first step is to intializited the git in the project file 
+2 ----> ls -a ----> this comand is used to to get the hidden folders and file in th project "-a" is the actual thing which help us to see the hidden folder 
